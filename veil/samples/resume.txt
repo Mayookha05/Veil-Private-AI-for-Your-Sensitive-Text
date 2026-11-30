@@ -1,0 +1,17 @@
+FATIMA SHAIKH
+42, Rose Villa, Bandra West, Mumbai 400050 | +91 87654 32109 | fatima.shaikh@example.org
+PAN: BQRPS5678M
+
+PROFILE
+Data analyst with 4 years of experience in retail banking analytics at Coastal Bank of India.
+
+EXPERIENCE
+Senior Analyst, Coastal Bank of India (2022 - present), Employee ID EMP-48213
+- Built a churn model that cut customer attrition by 12%.
+- Led a team of three analysts reporting to Vikram Rao, Head of Analytics.
+
+Analyst, Bluewave Retail Pvt. Ltd. (2020 - 2022)
+- Automated weekly sales dashboards in SQL and Looker.
+
+EDUCATION
+B.Tech, Computer Science, Cochin University of Science and Technology, 2020

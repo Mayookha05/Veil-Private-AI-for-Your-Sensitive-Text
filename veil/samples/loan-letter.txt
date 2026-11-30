@@ -1,0 +1,17 @@
+Subject: Home loan application - additional documents
+
+Dear Mr. Rohan Mehta,
+
+Thank you for your home loan application with Sunrise Finance Ltd. To complete verification for applicant Priya Sharma, we need the following:
+
+- Aadhaar number: 2345 6789 0123
+- PAN: ABCPS1234K
+- Salary account: Account No. 501002345678 (IFSC HDFC0001234)
+
+Please confirm the property address: Flat 12B, Lotus Residency, MG Road, Kochi, Kerala 682016.
+
+If you have questions, call me on +91 98765 43210 or write to priya.sharma@example.com.
+
+Regards,
+Anil Kumar
+Loan Officer, Sunrise Finance Ltd.

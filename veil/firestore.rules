@@ -1,0 +1,17 @@
+rules_version = '2';
+// Veil stores only task templates per anonymous user. Never pasted text.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid}/templates/{templateId} {
+      allow read, delete: if request.auth != null && request.auth.uid == uid;
+      allow create: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['name', 'task', 'route', 'createdAt'])
+        && request.resource.data.name is string && request.resource.data.name.size() <= 60
+        && request.resource.data.task is string && request.resource.data.task.size() <= 500
+        && request.resource.data.route in ['auto', 'deep', 'private'];
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
