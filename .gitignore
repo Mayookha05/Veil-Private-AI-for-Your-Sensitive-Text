@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-web/
+.firebase/
+.env
+.env.local
+*.zip
+.DS_Store
